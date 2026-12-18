@@ -83,6 +83,27 @@ button, a, [role="button"] {
   line-height: 1.2;
 }
 
+.site-logo {
+  width: clamp(64px, 18vw, 84px);
+  height: auto;
+  display: block;
+  margin: 0 auto 0.65rem;
+  filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.25));
+}
+
+.project-credit {
+  margin-top: 0.55rem;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.project-supervisor {
+  margin-top: 0.2rem;
+  font-size: 0.88rem;
+  color: #d8e8dc;
+}
+
 .search-section {
   margin-top: 1.15rem;
   display: flex;
@@ -1186,7 +1207,10 @@ main {
 
   <!-- Site Header -->
   <header class="site-header">
+    <img class="site-logo" src="images/iust-logo.png" alt="IUST — Islamic University of Science and Technology, Kashmir" />
     <h1 class="site-title">Biodiversity of Chatlam</h1>
+    <p class="project-credit">A Project by Aazim Ameen &amp; Fardeen Tariq</p>
+    <p class="project-supervisor">Under the Supervision of Dr. Rayees Ahmad Shah</p>
     
     <div class="search-section">
       <div class="search-bar-wrap">
